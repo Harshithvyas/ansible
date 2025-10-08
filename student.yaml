@@ -1,0 +1,47 @@
+# List of student objects
+- name: "sivakumar reddy m"
+  dob: "01-01-01"
+  age: 21
+  address:
+    - doorNo: 4-32
+      street: "gandhi nagar"
+      city: hyderabad
+      pin: 534565
+      type: current
+    - doorNo: 4-32
+      street: "gandhi nagar"
+      city: hyderabad
+      pin: 534565
+      type: perm
+  skills:
+    - java
+    - devops
+    - cloud
+
+- name: "ramesh"
+  dob: "01-01-01"
+  age: 21
+  address:
+    - doorNo: 4-32
+      street: "gandhi nagar"
+      city: hyderabad
+      pin: 534565
+      type: current
+  skills:
+    - python
+    - aws
+    - docker
+
+- name: "harshith"
+  dob: "23-05-04"
+  age: 21
+  address:
+    - doorNo: 1-45
+      street: "rajaji street"
+      city: kadapa
+      pin: 516001
+      type: current
+  skills:
+    - cloud
+    - ansible
+    - linux
